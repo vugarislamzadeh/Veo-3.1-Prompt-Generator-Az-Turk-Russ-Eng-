@@ -1,0 +1,5 @@
+{
+  "name": "Veo 3.1 Prompt Generator",
+  "description": "A professional AI-powered tool that converts raw creative ideas into precise, engineering-grade JSON prompts for the Google Veo 3.1 video generation model.",
+  "requestFramePermissions": []
+}
